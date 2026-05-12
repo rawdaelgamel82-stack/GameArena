@@ -1,0 +1,739 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "days one", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(241, 241, 241);
+  background-color: rgb(11, 14, 19);
+}
+
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+ul {
+  list-style: none;
+}
+:root {
+  --main-color: rgb(203, 254, 28);
+}
+::selection {
+  color: black;
+  background-color: rgb(203, 254, 28);
+}
+.navbar {
+  color: rgb(241, 241, 241);
+}
+.navbar-game .right {
+  color: rgb(203, 254, 28);
+}
+.navbar-brand:hover {
+  color: rgb(203, 254, 28);
+}
+.navbar-brand {
+  color: rgb(203, 254, 28);
+}
+.nav-link {
+  font-size: small;
+}
+.navbar-nav .nav-link {
+  color: white;
+}
+.navbar-nav .nav-link.active {
+  color: var(--main-color);
+}
+.navbar-nav .nav-link:hover {
+  color: var(--main-color);
+}
+.navbar-nav {
+  color: var(--main-color);
+}
+.navbar .left button {
+  background: var(--main-color);
+  font-size: 12px;
+  font-weight: 500;
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar .left button::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  /* علشان الحركه تيجي من اليمين للشمالش */
+  left: -100%;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    /* علشان تيجي فى النص وتكون بتلمع */ rgb(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  /* علشان تبقى مايله */
+  transform: skew(25deg);
+
+  transition: all 1s;
+}
+.navbar .left button:hover:after {
+  left: 100%;
+}
+.navbar .left button:hover {
+  background-color: rgb(114, 147, 3);
+}
+.navbar .left i:hover {
+  color: var(--main-color);
+}
+#bar {
+  color: white;
+}
+#bar:hover {
+  color: var(--main-color);
+}
+.navbar .collapse ul {
+  border-bottom: 1px solid rgb(56, 55, 55);
+}
+
+main {
+  padding-top: 170px;
+}
+main .hero-section .diferent h2 {
+  font-size: 35px;
+  font-weight: 900;
+}
+main .hero-section .diferent h2 span:nth-child(2) {
+  color: var(--main-color);
+}
+main .hero-section .diferent p {
+  font-size: 12px;
+  font-weight: 100;
+  color: rgb(184, 188, 195);
+}
+main .hero-section .diferent .buttons button:nth-child(1) {
+  background-color: var(--main-color);
+  font-size: 12px;
+}
+main .hero-section .diferent .buttons button {
+  position: relative;
+  overflow: hidden;
+}
+
+main .hero-section .diferent .buttons button::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+
+  left: -100%;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgb(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  transform: skew(25deg);
+
+  transition: all 1s;
+}
+main .hero-section .diferent .buttons button:hover::after {
+  left: 100%;
+}
+main .hero-section .diferent .buttons button:hover {
+  background-color: rgb(114, 147, 3);
+}
+main .hero-section .diferent .buttons .two:hover {
+  background-color: var(--main-color);
+  color: black;
+}
+main .hero-section .diferent .buttons .two {
+  background-color: black;
+}
+main .hero-section .diferent .buttons button:nth-child(2) {
+  border: solid 2px var(--main-color);
+  color: var(--main-color);
+  font-size: 12px;
+}
+main .hero-section .image {
+  width: 450px;
+}
+main .hero-section .image .text p {
+  font-size: 10px;
+  color: gray;
+  font-weight: 100;
+}
+main .hero-section .image button i {
+  color: var(--main-color);
+}
+main .hero-section .image button {
+  bottom: -10px;
+  left: -10px;
+}
+main .hero-section .image img {
+  /* هنخلي اللون شفاف علشان الالوان الى هنحطها تظهر */
+  border: solid 5px transparent;
+  background-image:
+    linear-gradient(#000, #000),
+    linear-gradient(to right, rgb(202, 254, 29), rgb(7, 224, 115));
+  /* علشان الالوان تظهر على البوردر */
+  background-origin: border-box;
+  /* بتخلي اللون  الاسود يظهر دحل حدود الصوره بخفيه يعني علشان ابين الالوان التانيه
+  بروح للونين التانين بخليهم ياحدو مساحة البوردر كلها */
+  background-clip: content-box, border-box;
+
+  object-fit: cover;
+  object-position: center;
+}
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url("../image/hero-bg-H6PoyNYD.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .title span {
+  color: var(--main-color);
+  position: relative;
+  font-size: 12px;
+}
+main .what .title p {
+  font-size: 18px;
+}
+
+main .what .title p span {
+  color: var(--main-color);
+  font-size: 18px;
+}
+main .what .title p span::before,
+main .what .title p span::after {
+  display: none;
+}
+main .title span::before,
+main .title span::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 70px;
+  height: 2px;
+}
+main .title span::before {
+  right: calc(100% + 15px);
+  background-image: linear-gradient(to left, rgb(203, 254, 28), black);
+}
+main .title span::after {
+  left: calc(100% + 15px);
+  background-image: linear-gradient(to right, rgb(203, 254, 28), black);
+}
+main .title h2 {
+  font-weight: 700;
+}
+main .our-games footer i {
+  width: 50px;
+  height: 50px;
+  transition: all 0.3s;
+}
+main .our-games footer i:hover {
+  border-color: var(--main-color) !important;
+}
+main .our-games footer button {
+  border: solid 2px var(--main-color);
+  color: var(--main-color);
+  font-size: 12px;
+  font-weight: 200;
+  background-color: #000;
+  width: 100%;
+  margin-bottom: 50px;
+}
+main .our-games footer button:hover {
+  background-color: var(--main-color);
+  color: black;
+}
+
+main .what .what-cards .cards {
+  background-color: rgb(26, 26, 26);
+  border: 1px solid rgb(60, 60, 60);
+  position: relative;
+  overflow: hidden;
+}
+main .what .what-cards .cards h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+main .what .what-cards .cards i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 7px;
+  background-color: rgb(39, 36, 48);
+  color: var(--main-color);
+  font-size: 18px;
+}
+main .what .what-cards .cards:hover i {
+  background-color: var(--main-color);
+  color: rgb(60, 60, 60);
+}
+main .what .what-cards .cards:hover {
+  border-color: var(--main-color);
+}
+main .what .what-cards .cards::before,
+main .what .what-cards .cards::after {
+  content: "";
+  position: absolute;
+  border-style: solid;
+  border-color: var(--main-color) transparent transparent transparent;
+  transition: all 0.5s;
+}
+main .what .what-cards .cards::after {
+  border-width: 25px 25px 0 0;
+  top: 10px;
+  left: -25px;
+}
+main .what .what-cards .cards:hover::after {
+  top: 10;
+  left: 10px;
+}
+main .what .what-cards .cards::before {
+  border-color: transparent transparent var(--main-color) transparent;
+  border-width: 0 0 25px 25px;
+  bottom: -10px;
+  right: -25px;
+}
+main .what .what-cards .cards:hover::before {
+  bottom: 10px;
+  right: 10px;
+}
+main .what .what-cards {
+  position: relative;
+}
+
+main .what .ticker::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  height: 3px;
+  background-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgb(203, 254, 28) 10%,
+    transparent 100%
+  );
+  box-shadow: 0px 0px 20px rgb(203, 254, 28);
+}
+.ticker {
+  margin-top: 70px;
+  padding: 30px;
+  background-image: radial-gradient(
+    ellipse 70% 58% at center,
+    rgb(203, 254, 28) 0%,
+
+    transparent 90%
+  );
+  position: relative;
+  margin-bottom: 50px;
+  overflow: hidden;
+  padding-top: 100px;
+}
+.tivker-content {
+  animation: scroll 20s linear infinite;
+  width: max-content;
+}
+.numTwo {
+  animation: scrolltwo 20s linear infinite;
+  width: max-content;
+}
+.tivker-content .image {
+  width: 100px;
+  height: 100px;
+  /*  علشان ميصغروش*/
+  flex-shrink: 0;
+  padding-inline: 10px;
+}
+.tivker-content .image img {
+  border-radius: 15px;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-30%);
+  }
+}
+@keyframes scrolltwo {
+  0% {
+    transform: translateX(-30%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+main .our-best {
+  margin-bottom: 50px;
+}
+main .our-best .title h2,
+main .touch .title h2 {
+  font-weight: 700;
+  font-size: 40px;
+  color: white;
+}
+main .our-best .title p,
+main .touch .title p {
+  /* علشان الخط يبقى انعم شويه */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: rgb(153, 161, 175);
+}
+main .our-best .black-cards .person-card:nth-child(1) {
+  background-image: url(../image/avatar-1-Bk0fx3lX.png);
+}
+main .our-best .black-cards .person-card:nth-child(2) {
+  background-image: url(../image/avatar-2-DSM5R69_.png);
+}
+main .our-best .black-cards .person-card:nth-child(3) {
+  background-image: url(../image/avatar-3-CISh2V2J.png);
+}
+main .our-best .black-cards .person-card:nth-child(4) {
+  background-image: url(../image/avatar-4-BCbP093U.png);
+}
+main .our-best .black-cards .person-card:nth-child(5) {
+  background-image: url(../image/avatar-5-CKJm2Bjf.png);
+}
+main .our-best .black-cards .person-card:nth-child(6) {
+  background-image: url(../image/avatar-6-BC4VdJS3.png);
+}
+main .our-best .black-cards .person-card:nth-child(7) {
+  background-image: url(../image/avatar-7-B1LKlfbK.png);
+}
+main .our-best .black-cards .person-card:nth-child(8) {
+  background-image: url(../image/avatar-8-DlHfYIx6.png);
+}
+
+main .our-best .black-cards .person-card {
+  background-position: center;
+  background-size: cover;
+  min-height: 290px;
+  position: relative;
+  overflow: hidden;
+}
+main .our-best .person-card::after {
+  /* هشتغل افتر علشان اقدر احرك الصوره لفوق */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  /* علشان اعمل الصوره ابيض واسود */
+  backdrop-filter: grayscale(100%);
+  transition: all 1.5s ease;
+}
+main .our-best .person-card:hover::after {
+  transform: translateY(-100%);
+}
+main .our-best .person-card .text h2 {
+  font-size: 20px;
+}
+main .our-best .person-card .text h3 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 13px;
+  color: var(--main-color);
+}
+main .our-best .person-card .text p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12px;
+}
+
+main .our-best .person-card span {
+  writing-mode: vertical-rl;
+  color: var(--main-color);
+}
+main .touch .contact-card .cards {
+  background-color: rgb(30, 41, 57);
+}
+main .touch .contact-card .cards i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--main-color);
+  color: black;
+  font-size: 18px;
+}
+main .touch .contact-card .cards h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+main .touch .contact-card .cards p {
+  /* علشان الخط يبقى انعم شويه */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: rgb(153, 161, 175);
+}
+.conatat-form {
+  background-color: rgb(30, 41, 57);
+}
+.conatat-form .input-content input,
+.conatat-form .input-content select,
+.conatat-form .input-content textarea,
+#check {
+  background-color: rgb(54, 65, 83);
+  color: rgb(147, 153, 162);
+  font-size: 15px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border: 1px solid rgb(74, 85, 101);
+}
+.conatat-form .input-content input:focus,
+.conatat-form .input-content select:focus,
+.conatat-form .input-content textarea:focus {
+  border: solid 2px var(--main-color);
+  outline: none;
+}
+#check:focus {
+  /* 
+  علشان مش عاوز ياخد border */
+  outline: solid 2px var(--main-color);
+}
+
+.conatat-form .input-content label {
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.conatat-form .input-content textarea {
+  resize: none;
+}
+#check-card label {
+  color: rgb(147, 153, 162);
+  font-size: 12px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+#check {
+  width: 20px;
+  height: 20px;
+}
+.conatat-form button {
+  background-color: var(--main-color);
+  color: black;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+.conatat-form button i {
+  margin-top: 7px;
+  margin-left: 5px;
+}
+.conatat-form button::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+
+  left: -100%;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgb(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  transform: skew(25deg);
+
+  transition: all 1s;
+}
+.conatat-form button:hover::after {
+  left: 100%;
+}
+.conatat-form button:hover {
+  background-color: rgb(114, 147, 3);
+}
+.conatat-form .last {
+  position: relative;
+}
+.conatat-form .last span {
+  color: var(--main-color);
+  font-size: 20px;
+}
+.conatat-form .last p {
+  color: rgb(147, 153, 162);
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.conatat-form .last::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 100%;
+  top: -15px;
+  background-color: rgb(54, 65, 83);
+}
+main .touch .lift .join {
+  background-image: linear-gradient(
+    to right,
+    rgb(201, 253, 32),
+    rgb(14, 224, 114)
+  );
+  background-position: center;
+  background-size: cover;
+  color: black;
+}
+main .touch .lift .join h2 {
+  font-size: 20px;
+}
+main .touch .lift .join p {
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main .touch .lift .join i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: black;
+  color: var(--main-color);
+  font-size: 18px;
+}
+main .touch {
+  margin-bottom: 60px;
+  background-color: rgb(13, 17, 25);
+}
+main .last-footer {
+  background-color: black;
+  margin-left: 0;
+}
+main .last-footer .up i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: transparent;
+  color: rgb(130, 141, 159);
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+main .last-footer .up .right i {
+  color: var(--main-color);
+}
+main .last-footer .up p {
+  margin-top: 10px;
+  color: rgb(147, 153, 162);
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main .last-footer .more-links h2 {
+  font-size: 20px;
+}
+main .last-footer .more-links a,
+main .last-footer .nav-foo-las a {
+  margin-top: 10px;
+  color: rgb(147, 153, 162);
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main .last-footer .navbar-footer p {
+  margin-top: 10px;
+  color: rgb(147, 153, 162);
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main .last-footer .navbar-footer {
+  position: relative;
+  margin-top: 50px;
+  width: 100%;
+}
+main .last-footer .more-links {
+  position: relative;
+}
+main .last-footer .first-link::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 100%;
+  bottom: -20px;
+  background-color: rgb(54, 65, 83);
+}
+@media (min-width: 760px) {
+  main .hero-section .image {
+    width: 600px;
+  }
+  main .our-games footer button {
+    width: 200px;
+  }
+}
+@media (min-width: 992px) {
+  .navbar .collapse ul {
+    border: none;
+  }
+  main .hero-section .image {
+    width: 700px;
+  }
+
+  main .hero-section .title h2 {
+    font-size: 60px !important;
+    font-weight: 900;
+  }
+  main .title span {
+    font-size: 16px;
+  }
+  main .title h2 {
+    font-weight: 900;
+    font-size: 50px !important;
+  }
+  main .what .what-cards .cards i {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  main .what .ticker::after {
+    width: 50%;
+  }
+  main .our-best .person-card {
+    max-width: 23%;
+    margin-left: auto;
+  }
+  main .last-footer .up {
+    width: 25%;
+  }
+  main .last-footer .more-links {
+    width: 65%;
+  }
+}
+main .last-footer a:hover,
+main .last-footer i:hover {
+  color: var(--main-color);
+}
+main .our-games .fa-arrow-left:hover,
+main .our-games .fa-arrow-right:hover {
+  border-color: var(--main-color);
+}
